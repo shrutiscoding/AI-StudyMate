@@ -76,12 +76,12 @@ The application uses Retrieval-Augmented Generation (RAG) to provide document-gr
 
 Supabase manages two types of storage:
 
-**1. File Storage**
+### 1. File Storage
 - Stores uploaded PDF documents.
 - Uses a private storage bucket.
 - Organizes files by student and document ID.
 
-**2. Vector Storage**
+### 2. Vector Storage
 - Stores extracted document chunks.
 - Stores 384-dimensional embeddings.
 - Maintains document IDs and page metadata.
@@ -101,7 +101,7 @@ AI-StudyMate/
 ├── .gitignore
 ├── README.md
 ├── AI_StudyMate_Architecture_Diagram.png
-│
+|── AI_StudyMate_Planning_Report.pdf
 └── utils/
     ├── __init__.py
     └── pdf_processor.py
@@ -123,7 +123,7 @@ SUPABASE_SERVICE_ROLE_KEY=your_supabase_secret_key
 
 SUPABASE_STORAGE_BUCKET=study-materials
 
-EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+EMBEDDING_MODEL=all-MiniLM-L6-v2
 EMBEDDING_DIMENSION=384
 ```
 
@@ -168,10 +168,13 @@ pip install -r requirements.txt
 
 Copy `.env.example` to `.env` and add your actual OpenRouter API key.
 
-```env
-OPENROUTER_API_KEY=your_actual_api_key
-OPENROUTER_MODEL=openrouter/free
+**Windows PowerShell:**
+
+```powershell
+Copy-Item .env.example .env
 ```
+
+Then edit `.env` and add your actual API key.
 
 ### 5. Test the OpenRouter API
 
@@ -203,17 +206,19 @@ Upload a text-based PDF to view extracted text page by page.
 - Enable Row Level Security (RLS).
 - Restrict student access to their own documents and learning records.
 - Perform privileged database operations on the backend.
+- Never expose Supabase secret/service-role keys in client-side code or public repositories.
 
 ## Project Status
 
 **Day 1 Completed – DevNest.code GenAI Internship**
 
-- Project folder and virtual environment setup.
+- Project folder and Python virtual environment setup.
 - OpenRouter API connectivity test completed successfully.
 - Basic Streamlit PDF upload interface implemented.
 - PyMuPDF page-by-page text extraction implemented.
 - PDF page numbering and error handling implemented.
-- Tested PDF upload and text extraction.
+- PDF upload and detection of a 14-page document tested successfully.
+- Text extraction verification with a selectable-text PDF is pending.
 
 **Upcoming Phases:**
 - Text chunking and embeddings.
