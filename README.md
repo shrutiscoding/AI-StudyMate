@@ -89,11 +89,16 @@ Supabase manages two types of storage:
 
 Additional PostgreSQL tables maintain document information and learning progress.
 
+<<<<<<< HEAD
 ## Project Structure (Current Day 1 Build)
+=======
+## Project Structure
+>>>>>>> e5cfbbce267773e550bfb9b71fdf51e190e03a45
 
 ```text
 AI-StudyMate/
 │
+<<<<<<< HEAD
 ├── app.py                                # Day 1 Streamlit UI (PDF upload & page-by-page text)
 ├── test_openrouter.py                    # Standalone OpenRouter API connectivity test
 ├── requirements.txt                      # Day 1 Python dependencies
@@ -111,6 +116,26 @@ AI-StudyMate/
 
 *(Future phases will add chunking, embeddings, Supabase integration, RAG Q&A, quizzes, flashcards, and progress tracking, along with `database/schema.sql` and automated `tests/`.)*
 
+=======
+├── app/
+│   └── README.md
+│
+├── database/
+│   └── schema.sql
+│
+├── docs/
+│   ├── planning-report.pdf
+│   └── architecture.md
+│
+├── tests/
+│   └── README.md
+│
+├── .env.example
+├── .gitignore
+└── README.md
+```
+
+>>>>>>> e5cfbbce267773e550bfb9b71fdf51e190e03a45
 ## Environment Variables
 
 Create a `.env` file in the project root and configure the following variables:
@@ -131,6 +156,7 @@ EMBEDDING_DIMENSION=384
 
 Never commit your actual `.env` file or expose secret keys.
 
+<<<<<<< HEAD
 ## Day 1 Setup and Installation
 
 ### Prerequisites
@@ -187,6 +213,20 @@ streamlit run app.py
 Open the local URL displayed in your terminal (usually `http://localhost:8501`), upload a text-based PDF, and review the extracted text page by page (`Page 1:`, `Page 2:`, ...).
 
 > **Note on scanned PDFs:** OCR is not implemented in Day 1. If a PDF contains no selectable text (for example, a scanned or image-only PDF), the app displays a clear warning instead of pretending OCR ran.
+=======
+## Installation
+
+Project implementation and installation instructions will be finalized after the initial architecture review.
+
+Proposed setup:
+
+1. Clone the repository.
+2. Create a Python virtual environment.
+3. Install project dependencies.
+4. Configure environment variables.
+5. Connect the application to Supabase.
+6. Run the Streamlit application.
+>>>>>>> e5cfbbce267773e550bfb9b71fdf51e190e03a45
 
 ## Security
 
@@ -198,8 +238,12 @@ Open the local URL displayed in your terminal (usually `http://localhost:8501`),
 
 ## Project Status
 
+<<<<<<< HEAD
 **Day 1 Completed (DevNest.code GenAI Internship):** Project setup, virtual environment, OpenRouter API test script, and basic Streamlit PDF upload + PyMuPDF page-by-page text extraction app.  
 **Upcoming Phases:** Text chunking, MiniLM embeddings, Supabase PostgreSQL + pgvector storage, RAG Q&A with citations, summaries, quizzes, flashcards, and progress tracking.
+=======
+Planning and architecture phase – DevNest.code GenAI Internship.
+>>>>>>> e5cfbbce267773e550bfb9b71fdf51e190e03a45
 
 ## Expected Deliverables
 
