@@ -92,9 +92,6 @@ Additional PostgreSQL tables maintain document information and learning progress
 <<<<<<< HEAD
 ## Project Structure (Current Day 1 Build)
 =======
-## Project Structure
->>>>>>> e5cfbbce267773e550bfb9b71fdf51e190e03a45
-
 ```text
 AI-StudyMate/
 │
@@ -107,7 +104,6 @@ AI-StudyMate/
 ├── README.md                             # Project overview & Day 1 setup instructions
 ├── AI_StudyMate_Planning_Report.pdf      # First Review planning report
 ├── AI_StudyMate_Architecture_Diagram.png # Labelled system architecture diagram
-├── FIRST_REVIEW_CHECKLIST.pdf            # First Review audit checklist
 │
 └── utils/
     ├── __init__.py                       # Utility package exports
@@ -116,26 +112,6 @@ AI-StudyMate/
 
 *(Future phases will add chunking, embeddings, Supabase integration, RAG Q&A, quizzes, flashcards, and progress tracking, along with `database/schema.sql` and automated `tests/`.)*
 
-=======
-├── app/
-│   └── README.md
-│
-├── database/
-│   └── schema.sql
-│
-├── docs/
-│   ├── planning-report.pdf
-│   └── architecture.md
-│
-├── tests/
-│   └── README.md
-│
-├── .env.example
-├── .gitignore
-└── README.md
-```
-
->>>>>>> e5cfbbce267773e550bfb9b71fdf51e190e03a45
 ## Environment Variables
 
 Create a `.env` file in the project root and configure the following variables:
